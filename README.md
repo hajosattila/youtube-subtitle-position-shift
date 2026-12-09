@@ -12,6 +12,4 @@ Custom userscript that dynamically shifts YouTube subtitle (CC) positions upward
 2. Open the [installation link](https://raw.githubusercontent.com/hajosattila/youtube-subtitle-position-shift/main/youtube-subtitle-position-shift.user.js) and confirm the userscript installation in your extension.
 3. Open or reload YouTube, then turn on captions (CC) in the video player.
 
-[Install from Greasy Fork](https://greasyfork.org/en/scripts/593375-youtube-subtitle-position-shift)
-
 [MIT License](LICENSE)
