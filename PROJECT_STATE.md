@@ -1,5 +1,12 @@
 # Project state
 
+## Remote checkpoint and verification
+
+- Repository: `hajosattila/youtube-subtitle-position-shift`; checkpoint branch: `main`.
+- Pre-migration remote tip: `c4b7c157a57e8180b87446fe929c78e66aa14487`. The workflow-only commit containing this section is the new checkpoint; resolve its full SHA from the live branch ref or the file history. Verify ancestry before resuming.
+- Application version verified in the pre-migration remote source: `1.0.1`. No application changes, version bump, release, or acceptance decision are part of this migration.
+- Existing acceptance, pending work, and historical checks remain as documented below. This migration verifies repository metadata and documentation diffs only; no new application runtime, build, external sync, or deployment validation was performed.
+
 ## Current on main
 
 - [YouTube Subtitle Position Shift](https://github.com/hajosattila/youtube-subtitle-position-shift) is an MIT-licensed userscript that raises existing captions to a bottom offset of 12% to keep them above the player controls. It matches `https://www.youtube.com/*`. Caption availability and activation are handled by YouTube.
