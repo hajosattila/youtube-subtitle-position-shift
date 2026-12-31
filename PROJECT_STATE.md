@@ -1,9 +1,9 @@
 # Project state
 
-## Workflow 1.2.2 checkpoint
+## Workflow 1.2.3 — checkpoint reference
 
 - Repository: `hajosattila/youtube-subtitle-position-shift`; state branch: `main`; remote ref: `refs/heads/main`.
-- Verified pre-migration remote tip: `ae5a52d1ddcabce22c92f2677ca51740191bced4`. This documentation-only commit extends that tip. Explicit EXIT checkpoints remain authoritative for RESUME; verify the live ref and ancestry.
+- Verified pre-1.2.2 migration remote tip: `ae5a52d1ddcabce22c92f2677ca51740191bced4`. The 1.2.2 documentation migration extended that tip. Explicit EXIT checkpoints remain authoritative for RESUME; verify the live ref and ancestry.
 - Earlier recorded checkpoint: `d8e27547f4a39a3616f31574b7799423a504dfc8`. Previously verified application version: `1.0.1`.
 - Implementation, versions, acceptance and pending work are unchanged. Only documentation and remote metadata are verified by this migration.
 
