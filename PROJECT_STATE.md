@@ -1,13 +1,11 @@
 # Project state
 
-## Remote checkpoint and verification
+## Workflow 1.2.2 checkpoint
 
-- Workflow: 1.2.1; remote ref: `refs/heads/main`. This documentation migration does not change implementation or acceptance status. Existing branch-specific status and pending work remain authoritative. Resume an explicit EXIT handoff on its recorded branch; defaults apply only to fresh tasks. Do not treat the latest tip alone as proof of a prior EXIT checkpoint.
-
-- Repository: `hajosattila/youtube-subtitle-position-shift`; checkpoint branch: `main`.
-- Verified pre-state-update checkpoint: `d8e27547f4a39a3616f31574b7799423a504dfc8`. Verify live ref and ancestry before resuming; the subsequent state-only commit extends this checkpoint.
-- Application version verified in the pre-migration remote source: `1.0.1`. No application changes, version bump, release, or acceptance decision are part of this migration.
-- Existing acceptance, pending work, and historical checks remain as documented below. This migration verifies repository metadata and documentation diffs only; no new application runtime, build, external sync, or deployment validation was performed.
+- Repository: `hajosattila/youtube-subtitle-position-shift`; state branch: `main`; remote ref: `refs/heads/main`.
+- Verified pre-migration remote tip: `ae5a52d1ddcabce22c92f2677ca51740191bced4`. This documentation-only commit extends that tip. Explicit EXIT checkpoints remain authoritative for RESUME; verify the live ref and ancestry.
+- Earlier recorded checkpoint: `d8e27547f4a39a3616f31574b7799423a504dfc8`. Previously verified application version: `1.0.1`.
+- Implementation, versions, acceptance and pending work are unchanged. Only documentation and remote metadata are verified by this migration.
 
 ## Current on main
 
