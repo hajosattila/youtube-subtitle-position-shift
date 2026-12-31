@@ -47,7 +47,7 @@
 - After a development push, report the commit, version if applicable, checks, limitations and the simplest test method. Continue remaining requested work without waiting for release approval; manual user testing is optional unless project rules require it, and must not be claimed unless confirmed.
 - Publishing application changes to main, production, or a stable release requires explicit approval for that destination and change (e.g. "mehet main-be"). Plain "mehet", routine acknowledgements and session labels are not release approval. Explicitly requested documentation-only pushes do not authorize an application release.
 - If only main exists, follow the established workflow: prepare and validate changes locally, and obtain release approval before publishing application changes. Do not create branches automatically.
-- After release approval, follow the existing project-specific versioning, changelog, and synchronization rules. Preserve unrelated experimental changes.
+- After release approval, follow the existing project-specific versioning and changelog rules. Preserve unrelated experimental changes. A release is complete once publication to GitHub succeeds and is verified.
 - Do not introduce beta versioning, new branches, CI/CD workflows or additional testing infrastructure without explicit approval. Use existing checks and report their limitations.
 - Record pending releases and relevant commits and verification limits in PROJECT_STATE.md at necessary handoffs.
 
@@ -68,9 +68,9 @@ This repository is a standalone browser userscript. Edit `youtube-subtitle-posit
 
 Write documentation, code comments, and developer-facing text in English. Communicate with the maintainer in Hungarian. Preserve existing user-facing language and localization. Keep script metadata and userscript-manager compatibility in mind, especially the name, namespace, and installation URL used by existing installations.
 
-This project publishes from `main`, which backs the direct GitHub installation link and is the intended Greasy Fork sync source. For script changes, run `node --check youtube-subtitle-position-shift.user.js` and, when possible, verify behavior in a userscript manager on a YouTube video with captions. For a script release, increment the metadata `@version` so update checks can detect it. Existing version tags use `vX.Y.Z`. Documentation alone does not require a script version bump.
+This project publishes from `main`, which backs the direct GitHub installation link. For script changes, run `node --check youtube-subtitle-position-shift.user.js` and, when possible, verify behavior in a userscript manager on a YouTube video with captions. For a script release, increment the metadata `@version` so update checks can detect it. Existing version tags use `vX.Y.Z`. Documentation alone does not require a script version bump.
 
-The GitHub README is the canonical public description and is also used on Greasy Fork. Use absolute URLs for shared images and file links. Keep the GitHub install badge pointed at the raw userscript and omit a separate Greasy Fork installation link in the README. Preserve unrelated work and avoid force-pushing.
+The GitHub README is the canonical public description. Use absolute URLs for shared images and file links. Keep the GitHub install badge pointed at the raw userscript. Preserve unrelated work and avoid force-pushing.
 
 ## Visual Verification
 
